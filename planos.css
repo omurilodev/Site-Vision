@@ -1,0 +1,1159 @@
+.whatsapp-link {
+    position: fixed; /* O segredo para ele "correr" junto com a tela */
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366; /* Verde Oficial do WhatsApp */
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000; /* Garante que fique acima de tudo */
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Efeito Hover (passar o mouse) */
+.whatsapp-link:hover {
+    transform: scale(1.1);
+    background-color: #128c7e; /* Verde mais escuro ao passar o mouse */
+}
+
+/* Ícone SVG */
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+    fill: #fff;
+}
+
+
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #421F38;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+
+  header{
+      background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+
+  }
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 110px;
+    margin-left: 120px;
+    font-family: 'Inter', sans-serif;
+}
+
+ul, li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-right: 20px;
+
+}
+
+nav ul a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+  }
+
+a{
+  text-decoration: none;
+}
+
+
+    footer a{
+    color: white;
+  }
+
+#conheceu{
+  height: 50px;
+  width: 520px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+
+#objetivo{
+  height: 100px;
+  width: 515px;
+}
+
+.logoPrincipal{
+  height: 80px;
+  cursor: pointer;
+}
+textarea{
+  font-size: 16px;
+  padding: 2px;
+}
+.fundoPlano{
+  position: absolute;
+  width: 100%;
+  top: 80px;
+  z-index: -1
+}
+
+.textoInicial{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  margin: 80px 300px 0 150px;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 0 6px 15.3px rgba(0, 0, 0, 0.25);
+  animation: inicio 2s ease-out forwards;
+
+}
+
+.textoInicial h2{
+  font-weight: 200;
+  font-size: 50px;
+  text-shadow: 0 6px 15.3px rgba(0, 0, 0, 0.25);
+
+}
+
+.textoInicial h1{
+  font-weight: 400;
+  font-size: 100px;
+  margin-top: -60px;
+text-shadow: 0 6px 15.3px rgba(0, 0, 0, 0.25);
+
+}
+
+.textoInicial p{
+  font-weight: 300;
+  font-size: 20px;
+  width: 600px;
+  margin-top: -60px;
+  text-shadow: 0 6px 15.3px rgba(0, 0, 0, 0.25);
+}
+
+.textoInicial a{
+  margin-top: 20px;
+  text-decoration: none;
+  color: white;
+  background-color: #0F1F2E;
+  padding: 15px 30px;
+  border-radius: 4px;
+  font-weight: 500;
+  box-shadow: 4px 12px 4px 7px rgba(0, 0, 0, 0.12);
+}
+
+.planos p{
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  color: #E1DAD2;
+  font-size: 22px;
+  font-weight: 100;
+  margin-top: 50px;
+  text-align: justify;
+  text-align: center;
+  justify-content: center;
+  margin-right: 200px;
+  width: 1050px;
+}
+
+.sino{
+  position: absolute;
+  z-index: -1;
+  top: 700px;
+  left: 0;
+}
+
+
+.tituloAulas{
+  display: flex;
+  justify-content: start;
+  font-weight: 400;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: white;
+  margin-top: 60px;
+}
+
+.asAulas{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0px 10px;
+  margin-bottom: 50px;
+}
+
+.asAulas h3{
+  font-family: 'inter';
+  display: flex;
+  align-content: center;
+  align-items: center;
+  color: #E1DAD2;
+  font-size: 20px;
+  font-weight: 300;
+  margin-top: 20px;
+  text-align: justify;
+  width: 700px;
+  box-sizing: border-box;
+}
+
+.asAulas h3::before{
+  content: '';
+  background-image: url('img/ativo.webp');
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 10px;
+  height: 20px;
+  width: 20px;
+ 
+}
+
+
+.titulo2 {
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: white;
+  margin-left: -350px;
+  position: relative;
+}
+
+.titulo2::before{
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  width: 600px;
+  height: 2px;
+  background-color: white;
+
+}
+
+.planos{
+  display: flex;
+  margin-left: 150px;
+  margin-top: 150px;
+}
+
+
+.planoFlight{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 100px;
+}
+
+.flight{
+  width: 1100px;
+  margin-left: 120px;
+  height: 400px;
+  position: relative;
+}
+
+.descricaoFlight{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 50px;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  position: absolute;
+  left: 200px;
+}
+
+.descricaoFlight h1{
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.descricaoFlight h2{
+  font-size: 24px;
+  font-weight: 200;
+  margin: 0;
+  margin-top: 10px;
+}
+
+.botoesPlanos{
+  display: flex;
+  flex-direction: row;
+  margin-top: 280px;
+  position: absolute;
+  left: 200px;
+  gap: 40px;
+}
+
+.botoesPlanos a{
+  text-decoration: none;
+  color: #0F1F2E;
+  background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+  padding: 15px 30px;
+  font-size: 24px;
+  font-weight: 500;
+  box-shadow: 4px 12px 4px 7px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.planoIntensive{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 100px;
+}
+
+.descricaoIntensive{
+    display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin-top: 100px;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  position: absolute;
+  left: 850px;
+}
+
+.descricaoIntensive h1{
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0;
+  text-align: right;
+}
+.descricaoIntensive h2{
+  font-size: 24px;
+  font-weight: 200;
+  margin: 0;
+  margin-top: 10px;
+  text-align: right;
+}
+
+
+.intensive{
+  width: 1100px;
+  height: 400px;
+  margin-right: -120px;
+  margin-top: 40px;
+}
+
+.botoesPlanos2{
+    display: flex;
+  flex-direction: row;
+  margin-top: 320px;
+  position: absolute;
+  left: 630px;
+  gap: 40px;
+}
+
+.botoesPlanos2 a{
+  text-decoration: none;
+  color: #0F1F2E;
+  background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+  padding: 15px 30px;
+  font-size: 24px;
+  font-weight: 500;
+  box-shadow: 4px 12px 4px 7px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.immersive{
+  width: 1100px;
+  height: 400px;
+  margin-right: -20px;
+  margin-top: 40px;
+}
+
+
+
+.planoImmersive{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.descricaoImmersive{
+    display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 100px;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  position: absolute;
+  left: 200px;
+}
+
+.descricaoImmersive h1{
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0;
+}
+.descricaoImmersive h2{
+  font-size: 24px;
+  font-weight: 200;
+  margin: 0;
+  margin-top: 10px;
+}
+.botoesPlanos3{
+  display: flex;
+  flex-direction: row;
+  margin-top: 280px;
+  position: absolute;
+  left: 200px;
+  gap: 40px;
+  margin-top: 330px;
+}
+.botoesPlanos3 a{
+  text-decoration: none;
+  color: #0F1F2E;
+  background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+  padding: 15px 30px;
+  font-size: 24px;
+  font-weight: 500;
+  box-shadow: 4px 12px 4px 7px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.textoFinal p{
+  font-weight: 100;
+  font-size: 62px;
+  justify-content: center;
+  width: 1100px;
+  text-shadow: 0 6px 15.3px rgba(0, 0, 0, 0.25);
+  color: #E1DAD2;
+  flex-wrap: wrap;
+  margin-top: 100px;
+  font-family: 'inter';
+  text-align: center;
+  text-shadow: 0 6px 9.2px rgba(0, 0, 0, 0.30);
+
+}
+
+.italico{
+  font-style: italic;
+  font-weight: 300;
+  font-family: 'Playfair Display';
+}
+
+
+/* O estilo do span itálico (mantido, mas sem a animação de width antiga) */
+.textoFinal p .italico {
+  font-style: italic;
+  /* display: inline-block; -> Não é mais necessário aqui */
+}
+
+/* --- NOVAS CLASSES PARA A ANIMAÇÃO --- */
+
+/* Classe que o JS vai colocar em cada letra individualmente ao carregar */
+.letra-escondida {
+  opacity: 0; /* Começa invisível */
+  /* Uma transição suave para não ficar "piscando" duro */
+  transition: opacity 0.05s ease-in; 
+}
+
+/* Classe que o JS vai adicionar uma por uma para revelar a letra */
+.letra-visivel {
+  opacity: 1 !important;
+}
+
+
+.aguiaPlanos{
+  position: absolute;
+  opacity: 0.3;
+  top: 2600px;
+  right: -100px;
+  z-index: -1;
+}
+
+
+.tituloDepoimento{
+  font-family: "Playfair Display";
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 45px;
+  color: #FFFFFF;
+  font-style: normal;
+  text-align: start;
+  margin-top: 80px;
+}
+
+.depoimentos{
+  display: flex;  
+  flex-direction: column;
+  align-items: flex-start;
+  
+}
+
+.cardsDepoimentos{
+  display: flex;
+  gap: 110px;
+  margin-top: 40px;
+}
+
+.cardsDepoimentos img{
+  width: 300px;
+  height: 400px;
+  cursor: pointer;
+  box-shadow: 0 4px 21.4px 8px rgba(0, 0, 0, 0.25);
+
+}
+
+.botaoVisionary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px auto 100px auto;
+    padding: 20px 80px;
+    background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+    box-shadow: -1px 13px 12.7px 9px rgba(0, 0, 0, 0.14);
+    color: #421F38;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    margin-top: 60px;
+    margin-left: 360px;
+}
+
+.form{
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+form{
+  overflow: hidden;
+  margin-left: 110px;
+}
+
+.form h1{
+  color: rgba(249, 247, 244, 0.98);
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 100;
+  margin-left: 110px;
+  margin-bottom: 0px;
+}
+
+.form h1::after{
+  content: '';
+  display: block;
+  width: 400px;
+  height: 2px;
+  background-color: white;
+  margin-top: 5px;
+}
+
+
+
+.ready{
+  font-style: italic;
+  font-weight: 500;
+}
+
+label{
+  display: block;
+  margin-top: 16px;
+  color: rgba(249, 247, 244, 0.98);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+input{
+  display: block;
+  margin-top: 10px;
+  width: 500px;
+  height: 20px;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+#enviar{
+  margin-top: 30px;
+  width: 240px;
+  height: 40px;
+  background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+  color: #421F38;
+  font-family: Inter;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 235px;
+  border-radius: 4px;
+  cursor: pointer !important;
+  z-index: 1000;
+  position: relative;
+}
+
+
+#objetivo{
+  height: 100px;
+}
+
+
+#conheceu{
+  height: 50px;
+  width: 520px;
+  border-radius: 4px;
+}
+
+
+
+
+
+.backForm{
+
+  position: absolute;
+  z-index: -1;
+  width: 1500px;
+  top: 3900px;
+  left: 0px;
+  right: 0px;
+
+  
+}
+
+footer{
+ background: linear-gradient(90deg, #9E8262 0%, #B59E81 100%);
+  height: 250px;
+  display: flex;
+  position: relative;
+  margin-top: 20px;
+}
+
+.xadrez{
+  position: absolute;
+  bottom: -1;
+  left: -1;
+  right: 0;
+  height: 250px;
+}
+
+
+
+.NaveFooter{
+  font-family: 'Playfair Display', serif;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 400;
+
+}
+
+.FooterNavegacao{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: -100px;  
+}
+
+
+.NavFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  font-size: 24px;
+}
+
+.tituloNav{
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 14px;
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+.contatoFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-size: 24px;
+}
+
+
+.logoFooter{
+  height: 50px;
+  cursor: pointer;
+}
+
+
+.logosFooter{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom: 10px;
+  left: 110px;
+  height: 60px;
+}
+
+.topic{
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  line-height: 34px;
+  font-size: 20px;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: white; /* Cor das barras */
+}
+
+
+@keyframes inicio{
+  0% {
+    opacity: 0; /* Começa invisível */
+    /* Move para a esquerda 100% do tamanho do próprio elemento ou uma distância fixa grande */
+    transform: translateX(-20%); 
+  }
+  100% {
+    opacity: 1; /* Fica totalmente visível */
+    transform: translateX(0); /* Volta para a posição natural */
+  }
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+  /* 1. Ajustes Gerais de Estrutura */
+  
+  *{
+    overflow-x: hidden ;
+  }
+  
+  body {
+    overflow-x: hidden !important; /* Garante que nada vaze lateralmente */
+    width: 100%;
+  }
+
+  /* 2. Reset de Imagens para não estourarem a tela */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 3. Header e Navegação */
+   nav {
+    flex-direction: row;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 0;
+  }
+
+
+  .logoPrincipal{
+    height: 60px;
+  }
+  
+  .hamburger {
+        display: block; /* Mostra o botão no mobile */
+        z-index: 1001; /* Fica acima do menu aberto */
+    }
+
+    /* Transformação do botão em "X" quando ativo */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* O Menu Lateral */
+    .nav-menu {
+        position: fixed;
+        left: -100%; /* Começa escondido à esquerda */
+        top: 0; /* Cola no topo, cobrindo tudo */
+        flex-direction: column;
+        background-color: #421F38; /* Fundo Roxo da marca */
+        width: 100%;
+        height: 100vh; /* Altura total da tela */
+        text-align: center;
+        transition: 0.3s;
+        padding-top: 120px; /* Espaço para não ficar em cima do logo */
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        z-index: 1000; /* Garante que fique acima do conteúdo */
+    }
+
+    .nav-menu.active {
+        left: 0; /* Traz o menu para a tela */
+    }
+
+    .nav-menu li {
+        margin: 25px 0;
+    }
+
+    /* Aumenta a fonte dos links no mobile para facilitar o toque */
+    .nav-menu a {
+        font-size: 24px;
+        font-weight: 500;
+        font-family: 'Playfair Display', serif;
+    }
+
+
+  nav img {
+    max-width: 150px; /* Reduz logo */
+  }
+  /* 4. Hero Section (Texto Inicial) */
+  .textoInicial {
+    margin: 40px 10px 0 20px; /* Margens laterais seguras */
+    align-items: center; /* Centraliza tudo */
+    text-align: center;
+  }
+
+  .textoInicial h1 {
+    font-size: 60px; /* Reduz de 100px para caber */
+    margin-top: -20px;
+  }
+
+  .textoInicial h2 {
+    font-size: 30px;
+  }
+
+  .textoInicial p {
+    width: 100%; /* Remove largura fixa de 600px */
+    font-size: 18px;
+    margin-top: -10px;
+  }
+  
+  .fundoPlano {
+    height: 100vh;
+    object-fit: cover; /* Garante que o fundo cubra sem distorcer */
+  }
+
+  /* 5. Seção de Planos (Intro) */
+  .planos {
+    flex-direction: column;
+    margin: 50px 20px; /* Remove margem esquerda gigante */
+  }
+
+  .titulo2 {
+    margin-left: 0; /* Remove margem negativa */
+    font-size: 26px;
+    text-align: center;
+    margin-top: 150px;
+    overflow-y: hidden;
+  }
+  
+  .titulo2::before {
+    width: 100%; /* Linha ajustada ao container */
+    left: 0;
+  }
+
+  .planos p.textoPlanos {
+    width: 100%;
+    margin-right: 0;
+    font-size: 18px;
+  }
+
+  .tituloAulas {
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* 6. Grid de Aulas */
+  .asAulas {
+    grid-template-columns: 1fr; /* 1 coluna em vez de 2 */
+    margin-bottom: 20px;
+  }
+
+  .asAulas h3 {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .asAulas h3::before{
+    width: 20px;
+    height: 20px;
+  }
+
+  /* 1. Resetar os containers principais */
+  .planoFlight, 
+  .planoIntensive, 
+  .planoImmersive {
+    width: 100%;
+    margin: 0 0 50px 0; /* Margem apenas embaixo para separar os cards */
+    position: relative; /* Garante que o absoluto fique dentro deste bloco */
+    overflow: hidden; /* Evita rolagem lateral indesejada */
+  }
+
+  /* 2. Ajustar as Imagens de fundo */
+  .flight, 
+  .intensive, 
+  .immersive {
+    width: 90%;       /* Ocupa a largura da tela */
+    height: 400px;     /* Altura fixa suficiente para caber o texto e botões */
+    margin: 0;         /* Remove as margens laterais do desktop */
+    object-fit: cover; /* A imagem cobre a área sem distorcer */
+    border-radius: 0;  /* Remove bordas arredondadas se houver */
+  }
+
+  /* 3. Centralizar as Descrições (Textos) */
+  .descricaoFlight, 
+  .descricaoIntensive, 
+  .descricaoImmersive {
+    position: absolute;
+    top: 40px;           /* Distância do topo */
+    left: 50%;           /* Move para o meio */
+    transform: translateX(-50%); /* Centraliza exatemente no meio */
+    margin: 0;           /* Remove margens antigas */
+    align-items: center; /* Alinha itens flex ao centro */
+    text-align: center;  /* Alinha o texto ao centro */
+    width: 90%;          /* Garante que o texto não toque nas bordas da tela */
+  }
+
+  /* Ajuste de tipografia para mobile */
+  .descricaoFlight h1, 
+  .descricaoIntensive h1, 
+  .descricaoImmersive h1 {
+    font-size: 28px;     /* Reduzi um pouco para não quebrar */
+    text-align: center;
+  }
+
+  .descricaoFlight h2, 
+  .descricaoIntensive h2, 
+  .descricaoImmersive h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  /* 4. Centralizar e Empilhar os Botões */
+  .botoesPlanos, 
+  .botoesPlanos2 {
+    position: absolute;
+    top: auto;          /* Anula o top do desktop */
+    bottom: 50px;       /* Fixa na parte de baixo do card */
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    
+    /* Mudança crucial: Empilhar botões um sobre o outro no celular */
+    flex-direction: column; 
+    width: 80%;         /* Largura dos botões */
+    gap: 15px;          /* Espaço entre os botões */
+  }
+
+  .botoesPlanos a, 
+  .botoesPlanos2 a, 
+  .botoesPlanos3 a {
+    font-size: 18px;    /* Fonte menor para caber no botão */
+    padding: 15px 10px;
+    width: 100%;        /* Botão ocupa a largura disponível */
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+  }
+
+  .botoesPlanos3{
+    width: 80%;
+    flex-direction: column;
+    gap: 15px;
+    top: -130px;
+    left: 10%;
+  }
+ 
+  /* DEPOIMENTOS */
+
+  .depoimentos {
+  padding: 0; /* Removi o padding lateral para o slide encostar na borda se quiser */
+  box-sizing: border-box;
+  margin-top: 50px;
+  /* align-items: center; -> Não necessário na div pai, mas não atrapalha */
+  overflow: hidden; /* Evita scroll horizontal indesejado na página inteira */
+}
+
+.cardsDepoimentos {
+  display: flex; /* Essencial para ficarem um ao lado do outro */
+  flex-direction: row;
+  
+  /* Lógica do Slide */
+  overflow-x: auto; /* Habilita o scroll horizontal */
+  scroll-snap-type: x mandatory; /* Faz "imã" no elemento ao soltar o dedo */
+  -webkit-overflow-scrolling: touch; /* Scroll suave no iOS */
+  
+  gap: 20px; /* Espaço entre os slides */
+  padding: 0 20px; /* Padding interno para o primeiro e último item não colarem na borda */
+  padding-bottom: 20px; /* Espaço extra para não cortar sombra se tiver */
+  
+  /* Esconder a barra de rolagem (opcional, fica mais clean) */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Esconder barra de rolagem no Chrome/Safari/Opera */
+.cardsDepoimentos::-webkit-scrollbar {
+  display: none;
+}
+
+.cardsDepoimentos img {
+  /* Tamanho do Slide */
+  width: 70%; /* DICA: Usar menos de 100% mostra uma pontinha do próximo slide, indicando que tem mais */
+  flex-shrink: 0; /* IMPORTANTE: Impede que a imagem encolha para caber na tela */
+  
+  height: auto;
+  scroll-snap-align: center; /* Centraliza a imagem na tela ao parar o scroll */
+  
+  /* Opcional: Design */
+  border-radius: 12px; 
+  object-fit: cover;
+  transition: transform 0.3s; /* Caso queira animar no futuro */
+}
+
+.tituloDepoimento {
+  font-size: 28px;
+  text-align: center;
+  margin: 40px 20px;
+}
+
+.botaoVisionary {
+    /* 1. Remove a margem fixa da esquerda e centraliza */
+    margin: 40px auto 60px auto; 
+    
+    /* 2. Ajusta a largura para caber na tela */
+    width: 100%;       /* Ocupa 80% da tela */
+    max-width: 500px; /* Trava num tamanho máximo */
+    
+    /* 3. Reduz o padding lateral exagerado (era 80px) */
+    padding: 15px 20px; 
+    
+    /* 4. Ajusta o tamanho da fonte para não quebrar */
+    font-size: 20px; 
+    
+    /* Garante o display correto para alinhar itens */
+    display: flex; 
+  }
+
+
+
+
+  
+  /* 8. Rodapé / Texto Final */
+  .textoFinal p {
+    font-size: 30px; /* Reduz de 62px */
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-top: 50px;
+    
+  }
+  
+  .aguiaPlanos {
+    top: 300px;
+    bottom: 0;
+    width: 80%;
+    
+  }
+
+  .backForm{
+    display: none;
+  }
+
+  .xadrez{
+    display: none;
+  }
+   .form {
+    margin-top: 20px;
+  }
+
+  form {
+    margin: 0 20px; /* Margem segura */
+  }
+
+  .form h1 {
+    margin-left: 20px;
+    font-size: 36px;
+  }
+
+  .form h1::after {
+    width: 97%; /* Linha decorativa ajustada */
+  }
+
+  input, textarea {
+    width: 100%; /* Inputs fluidos */
+    box-sizing: border-box; /* Garante que padding não estoure a largura */
+    height: auto;
+  }
+
+  select{
+    box-sizing: border-box;
+  }
+
+ #conheceu {
+    width: 100% !important;
+    box-sizing: border-box;
+    height: 40px !important;
+  }
+
+   footer {
+    height: auto;
+    flex-direction: column;
+    color: white;
+  }
+
+  .FooterNavegacao {
+    flex-direction: row;
+    margin-top: 0;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .NavFooter, .contatoFooter {
+    margin: 20px 0;
+    align-items: center;
+  }
+
+  .logosFooter {
+    position: relative; /* Remove absolute */
+    left: auto;
+    bottom: auto;
+    justify-content: center;
+    margin-top: 20px;
+  }
+    #enviar {
+    margin: 30px auto; /* Centraliza botão */
+    width: 200px;
+  }
+}

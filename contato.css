@@ -1,0 +1,624 @@
+.whatsapp-link {
+    position: fixed; /* O segredo para ele "correr" junto com a tela */
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366; /* Verde Oficial do WhatsApp */
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000; /* Garante que fique acima de tudo */
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Efeito Hover (passar o mouse) */
+.whatsapp-link:hover {
+    transform: scale(1.1);
+    background-color: #128c7e; /* Verde mais escuro ao passar o mouse */
+}
+
+/* Ícone SVG */
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+    fill: #fff;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #421F38;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+
+  header{
+      background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+
+  }
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 110px;
+    margin-left: 120px;
+    font-family: 'Inter', sans-serif;
+}
+
+ul, li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+textarea{
+  font-size: 16px;
+  padding: 2px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-right: 20px;
+
+}
+
+nav ul a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+  }
+
+ a{
+    text-decoration: none !important;
+     color: white ;
+  }
+
+  footer a{
+    color: white;
+  }
+
+.photo-grid img{
+  margin-top: 25px;
+}
+
+    .labelObjetivo{
+    margin-bottom: 5px;
+  }
+
+  .logoPrincipal{
+  height: 80px;
+  cursor: pointer;
+}
+
+.contatoTime{
+  font-size: 52px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  text-wrap: nowrap;
+  color: rgba(249, 247, 244, 0.98);
+  margin-bottom: 20px;
+}
+
+.contatoTime span{
+  font-style: italic;
+  color: #957755;
+}
+
+.contatoCurriculo{
+  font-size: 52px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  text-wrap: nowrap;
+  color: rgba(249, 247, 244, 0.98);
+    margin-bottom: 20px;
+
+}
+
+.contatoCurriculo span{
+  font-style: italic;
+  color: #957755;
+}
+
+#curriculo{
+  width: 500px;
+  height: 40px;
+  border: none;
+  padding: 10px;
+}
+
+
+.contatoFundo{
+  position: absolute;
+  right: 0;
+  top: 50px;
+  
+
+  
+
+  z-index: -1;
+}
+
+
+
+
+
+
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Duas colunas principais */
+  gap: 60px; /* Espaço entre formulários e fotos */
+  
+  /* Ajuste de alinhamento com a sua Nav */
+  margin-left: 130px;
+  margin-right: 110px;
+  
+  padding-top: 40px; /* Espaço entre a Nav e o início do Grid */
+ 
+}
+
+
+.forms-column {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+
+  form{
+  overflow: hidden;
+}
+
+.form h1{
+  color: rgba(249, 247, 244, 0.98);
+  font-family: "Playfair Display";
+  font-size: 64px;
+  font-weight: 100;
+  margin-left: 110px;
+  margin-bottom: 0px;
+}
+
+.form h1::after{
+  content: '';
+  display: block;
+  width: 420px;
+  height: 2px;
+  background-color: white;
+  margin-top: 5px;
+}
+
+
+
+.ready{
+  font-style: italic;
+  font-weight: 500;
+}
+
+label{
+  display: block;
+  margin-top: 16px;
+  color: rgba(249, 247, 244, 0.98);
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+}
+
+
+input[type="file"] {
+  display: none;
+}
+
+.labelCurriculo{
+  display: block;
+  margin-top: 30px;
+  width: 500px;
+  height: 100px; 
+  background-color: #f9f9f9; 
+  color: #757575; 
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+  
+  cursor: pointer;
+  box-sizing: content-box;
+}
+
+
+input{
+  display: block;
+  margin-top: 10px;
+  width: 500px;
+  height: 20px;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+#enviar{
+  margin-top: 30px;
+  width: 240px;
+  height: 40px;
+  background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+  color: #421F38;
+  font-family: Inter;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 130px;
+  border-radius: 4px;
+  cursor: pointer !important;
+  z-index: 1000;
+  position: relative;
+}
+
+
+#objetivo{
+  height: 100px;
+  width: 515px;
+}
+
+
+#conheceu{
+  height: 50px;
+  width: 520px;
+  border-radius: 4px;
+   font-size: 16px;
+}
+textarea{
+  font-size: 16px;
+  padding: 2px;
+}
+
+.backForm{
+
+  position: absolute;
+  z-index: -1;
+  width: 1500px;
+  top: 4100px;
+  left: 0px;
+  right: 0px;
+
+  
+}
+
+/* Esconde o hambúrguer no Desktop */
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: white; /* Cor das barras */
+}
+
+footer{
+ background: linear-gradient(90deg, #9E8262 0%, #B59E81 100%);
+  height: 250px;
+  display: flex;
+  position: relative;
+  margin-top: 20px;
+}
+
+.xadrez{
+  position: absolute;
+  bottom: -1;
+  left: -1;
+  right: 0;
+  height: 250px;
+}
+
+
+
+.NaveFooter{
+  font-family: 'Playfair Display', serif;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 400;
+
+}
+
+.FooterNavegacao{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: -100px;  
+}
+
+
+.NavFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  font-size: 24px;
+}
+
+.tituloNav{
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 14px;
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+.contatoFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-size: 24px;
+}
+
+
+.logoFooter{
+  height: 50px;
+  cursor: pointer;
+}
+
+
+.logosFooter{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom: 10px;
+  left: 110px;
+  height: 60px;
+}
+
+.topic{
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  line-height: 34px;
+  font-size: 20px;
+}
+
+/* =========================================
+   ADAPTAÇÃO MOBILE (Media Queries)
+   Adicione isso ao final do seu CSS
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  /* 1. Ajuste do Container Geral e Margens */
+  nav, 
+  .container, 
+  .form h1,
+  #enviar {
+    margin-left: 20px !important; /* Reduz margens laterais drásticas */
+    margin-right: 20px !important;
+    width: auto !important; /* Remove larguras fixas */
+  }
+
+  .container {
+    grid-template-columns: 1fr; /* Transforma 2 colunas em 1 */
+    padding-top: 20px;
+    gap: 40px;
+  }
+
+  /* 2. Menu de Navegação */
+  nav {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 0;
+  }
+
+ 
+  .labelObjetivo{
+    margin-bottom: 5px;
+  }
+
+
+  .logoPrincipal{
+    height: 60px;
+  }
+  
+  .hamburger {
+        display: block; /* Mostra o botão no mobile */
+        z-index: 1001; /* Fica acima do menu aberto */
+    }
+
+    /* Transformação do botão em "X" quando ativo */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* O Menu Lateral */
+.nav-menu {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #421F38;
+    z-index: 1000;
+    transition: 0.3s;
+    
+    /* Flexbox para centralizar TUDO */
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* Centraliza na Horizontal */
+    justify-content: center;  /* Centraliza na Vertical */
+    
+    /* Zera margens que empurravam o menu */
+    padding: 0 !important; 
+    margin: 0 !important;
+    box-shadow: none;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .nav-menu li {
+    margin: 25px 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-menu a {
+    font-size: 24px;
+    font-weight: 500;
+    font-family: 'Playfair Display', serif;
+    color: white; /* Garante cor branca */
+    text-decoration: none;
+  }
+
+
+  nav img {
+    max-width: 150px; /* Reduz logo */
+  }
+
+  /* 3. Tipografia */
+  .contatoTime, 
+  .contatoCurriculo {
+    font-size: 36px; /* Reduz tamanho da fonte */
+    text-wrap: wrap; /* Permite quebra de linha */
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* 4. Formulários e Inputs (Ponto Crítico) */
+  .form-block {
+    width: 100%;
+  }
+
+  /* Força os inputs a respeitarem a largura da tela */
+  input,  
+  .labelCurriculo,  
+  #curriculo,
+  #objetivo {
+    width: 100% !important; 
+    box-sizing: border-box; /* Garante que o padding não estoure a largura */
+    max-width: 100%;
+    height: auto !important; /* Ajusta altura automaticamente */
+  }
+
+  #conheceu {
+    width: 100% !important;
+    box-sizing: border-box;
+    height: 40px !important;
+  }
+  
+
+  /* Botão de envio centralizado e fluido */
+  #enviar {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+  /* 5. Ajuste das Imagens (Photo Grid) */
+ /* COPIE ISTO PARA DENTRO DO SEU @MEDIA QUERY */
+
+  /* --- INÍCIO OPÇÃO 2: CARROSSEL HORIZONTAL --- */
+  .photo-grid {
+    display: flex;
+    flex-direction: row; /* Força a linha horizontal */
+    overflow-x: auto; /* Habilita a rolagem lateral */
+    gap: 15px;
+    padding: 20px 0; /* Um pouco de respiro em cima e embaixo */
+    
+    /* Esconde a barra de rolagem feia (funciona na maioria dos browsers modernos) */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE/Edge */
+  }
+  .photo-grid::-webkit-scrollbar { display: none; } /* Chrome/Safari */
+
+
+  /* "Achata" a sua estrutura HTML para que tudo fique numa linha só */
+  .img-pair, .img-large {
+      display: flex;
+      gap: 15px;
+      flex: 0 0 auto; /* Impede que as imagens encolham */
+  }
+
+  /* Regra geral para as imagens do carrossel */
+  .photo-grid img {
+    height: 280px; /* Uma altura fixa para todas */
+    width: auto; /* A largura se ajusta à imagem */
+    object-fit: cover;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2); /* Uma sombra suave para destacar */
+  }
+  /* --- FIM OPÇÃO 2 --- */
+  /* 6. Tratamento do Fundo */
+  /* A imagem de fundo absoluta costuma quebrar no mobile. 
+     Opção: esconder ou fixar com opacidade menor */
+
+  .contatoFundo {
+    width: 100%;
+    top: 500px;
+    left: 0px;
+    overflow-x: hidden !important;
+  }
+
+    footer {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .FooterNavegacao {
+    flex-direction: row;
+    margin-top: 0;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .NavFooter, .contatoFooter {
+    margin: 20px 0;
+    align-items: center;
+  }
+
+  .logosFooter {
+    position: relative; /* Remove absolute */
+    left: auto;
+    bottom: auto;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .xadrez{
+    display: none; /* Esconde a imagem decorativa no mobile */
+  }
+
+  body {
+    overflow-x: hidden !important; /* Segurança extra */
+  }
+}

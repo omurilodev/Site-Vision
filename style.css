@@ -1,0 +1,1130 @@
+
+.whatsapp-link {
+    position: fixed; /* O segredo para ele "correr" junto com a tela */
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366; /* Verde Oficial do WhatsApp */
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000; /* Garante que fique acima de tudo */
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Efeito Hover (passar o mouse) */
+.whatsapp-link:hover {
+    transform: scale(1.1);
+    background-color: #128c7e; /* Verde mais escuro ao passar o mouse */
+}
+
+/* Ícone SVG */
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+    fill: #fff;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #421F38;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+  }
+
+  header{
+   background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+
+  }
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 110px;
+    margin-left: 120px;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  a{
+    text-decoration: none;
+  }
+
+  footer a{
+    color: white;
+  }
+
+.botaoVisionary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px auto 100px auto;
+    padding: 20px 80px;
+    background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+    box-shadow: -1px 13px 12.7px 9px rgba(0, 0, 0, 0.14);
+    color: #421F38;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    margin-top: 60px;
+    margin-left: 360px;
+}
+
+
+  #conheceu {
+    font-size: 16px;
+  }
+
+
+  
+  .pilar a{
+    color: white;
+  }
+
+    .pilar a:hover{
+    transform: translateX(10px);
+    transition: 0.8s ease;
+  }
+
+  .impar a{
+    color: #957755;
+  }
+
+ul, li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-right: 20px;
+
+}
+
+nav ul a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+  }
+
+  video{
+  width: 1100px;
+ 
+  margin-top: 40px;
+  margin-left: 110px;
+
+  }
+
+.logoPrincipal{
+  height: 80px;
+  cursor: pointer;
+}
+
+
+.videoinicio{
+  background-image: url(./img/vision_06_1_1x.webp);
+  background-size: cover;
+  background-position: center;
+  height: 1000px;
+  
+  }
+
+.cultureTitle{
+  position: absolute;
+  margin-left: 110px;
+  margin-top: 50px;
+  font-family: "Playfair Display";
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 76px;
+  color: #FFFFFF;
+  font-style: normal;
+  text-shadow: 5px 4px 12.7px rgba(0, 0, 0, 0.43);
+}
+span{
+  font-style: italic;
+}
+
+
+.fotoPilar{
+  position: absolute;
+  z-index: -1;
+ 
+  height: auto;
+  top: 700px;
+}
+
+.pilares{
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 250px;
+  margin-left: 110px;
+}
+
+.pilar{
+  display: flex;
+  justify-content: space-between;
+  margin-right: 130px;
+  font-size: 22px;
+  font-style: italic;
+  font-family: 'Inter', sans-serif;
+  border-top: 1px solid #FFFFFF;
+  color: rgba(249, 247, 244, 0.98);
+  font-weight: 100;
+}
+
+.pilar h2{
+  font-weight: 200;
+
+}
+
+.impar{
+  color: #957755;
+}
+
+.number{
+  margin-right: 20px;
+  font-weight: 100;
+  
+}
+.last{
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.banner {
+  position: relative; 
+  width: 100%;
+  max-width: 1100px;
+  height: 360px;
+  overflow: hidden;
+  margin-top: 80px;
+  cursor: grab;
+  user-select: none;
+  margin-right: 0px;
+  margin-left: 0px;
+  border: #957755 1px solid;
+}
+
+.slider-container {
+  width: 100%;
+  height: 100%;
+}
+
+.bannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  z-index: 1; /* Imagens na base */
+  border: #957755 1px solid;
+}
+
+.bannerImg.active {
+  opacity: 1;
+  z-index: 2; /* Imagem ativa logo acima */
+  cursor: grabbing;
+}
+
+.tituloBanner {
+  position: absolute;
+  z-index: 10; /* Valor alto para garantir que fique acima de tudo */
+  left: 100px;
+  top: 50%;
+  transform: translateY(-50%); 
+  
+  /* Tipografia e Estilo */
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.2;
+  color: #FFFFFF;
+  text-shadow: 5px 4px 12.7px rgba(0, 0, 0, 0.43);
+  pointer-events: none; 
+  margin: 0; /* Remove margens padrão que podem deslocar o texto */
+}
+
+#bannerSubtitulo{
+  font-family: 'inter';
+}
+
+
+.partners {
+  font-style: italic;
+  font-weight: bold;
+}
+
+.anos{
+  margin-top: 100px;
+  color: #FFF;
+  font-family: "Playfair Display";
+  font-size: 24px;
+  font-style: normal;
+  box-sizing: border-box;
+}
+
+.anos h1{
+  font-weight: 500;
+  font-size: 42px;
+  margin-right: 100px;
+  text-align: center;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+
+  
+}
+
+.paragrafos{
+  display: flex;
+  gap: 40px;
+}
+
+
+.anos p{
+  width: 300px;
+  font-size: 16px;
+  display: flex;
+  position: relative ;
+  gap: 10px;
+  background-color: #0F1F2E;
+  padding: 20px;
+  border-radius: 4px;
+  border: 1px solid #957755;
+  font-family: 'Inter';
+  font-weight: 300;
+  margin-left: 5px;
+}
+
+.anos p:hover{
+  transform: translateY(-5px);
+  transition: 0.5s ease-in;
+}
+
+.anos p::before{
+  content: url('./img/ativo.webp'); 
+  transform: translateY(4px); 
+}
+
+
+.anos h3{
+  margin-top: 20px;
+  text-align: center;
+  max-width: 1100px;
+  font-size: 20px;
+  font-weight: 200;
+}
+
+
+.daqui{
+  font-style: italic;
+  color: #957755;;
+}
+.voce{
+  font-style: italic;
+  color: #957755;
+}
+
+.botoesHome{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 40px;
+  margin-right: 100px;
+}
+
+
+.botaoIndividual{
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  background: linear-gradient(90deg, #957755 0.01%, #B59E81 99.99%);
+  padding: 0px 50px;
+  gap: 20px;
+  height: 120px;
+  border-radius: 4px;
+  height: 100px;
+}
+
+.botaoIndividual h1{
+  color: #421F38;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.2px;
+
+}
+
+.botaoIndividual a{
+  text-decoration: none;
+  
+
+}
+
+.logoIndividual{
+  height: 35px;
+
+}
+
+
+
+.botaoDupla{
+  background: linear-gradient(90deg, #B59E81 0%, #957755 100%);
+  display: flex;
+  align-items: center;
+  padding: 0px 50px;
+  gap: 20px;
+  border-radius: 4px;
+ 
+}
+
+.logoDupla{
+  height: 35px;
+}
+
+
+.botaoDupla h1{
+  color: #421F38;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.2px;
+}
+
+
+button{
+  display: flex;
+  align-items: center;
+  text-align: left;
+  color: #421F38;
+  border: none;
+  padding: 15px 100px;
+  font-size: 24px;
+  cursor: pointer;
+  height: 110px;
+  font-family: 'Playfair Display', serif;
+  margin-top: 30px;
+  font-weight: 500;
+  text-wrap: nowrap;
+  box-shadow: 4px 12px 4px 7px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+
+.tituloDepoimento{
+  font-family: "Playfair Display";
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 45px;
+  color: #FFFFFF;
+  font-style: normal;
+  text-align: start;
+  margin-top: 80px;
+}
+
+.depoimentos{
+  display: flex;  
+  flex-direction: column;
+  align-items: flex-start;
+  
+}
+
+.cardsDepoimentos{
+  display: flex;
+  gap: 110px;
+  margin-top: 40px;
+}
+
+.cardsDepoimentos img{
+  width: 300px;
+  height: 400px;
+  cursor: pointer;
+  box-shadow: 0 4px 21.4px 8px rgba(0, 0, 0, 0.25);
+
+}
+
+.aguiaHome{
+  position: absolute;
+  z-index: -1;
+  width: 600px;
+  height: auto;
+  top: 2050px;
+  left: 1000px;
+}
+
+.form{
+  margin-top: 100px;
+  overflow: hidden;
+}
+
+form{
+  overflow: hidden;
+  margin-left: 110px;
+}
+
+.form h1{
+  color: rgba(249, 247, 244, 0.98);
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 100;
+  margin-left: 110px;
+  margin-bottom: 0px;
+}
+
+.form h1::after{
+  content: '';
+  display: block;
+  width: 400px;
+  height: 2px;
+  background-color: white;
+  margin-top: 5px;
+}
+
+
+
+.ready{
+  font-style: italic;
+  font-weight: 500;
+}
+
+label{
+  display: block;
+  margin-top: 16px;
+  color: rgba(249, 247, 244, 0.98);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+input{
+  display: block;
+  margin-top: 10px;
+  width: 500px;
+  height: 20px;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+#enviar{
+  margin-top: 30px;
+  width: 240px;
+  height: 40px;
+  background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+  color: #421F38;
+  font-family: Inter;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 235px;
+  border-radius: 4px;
+  cursor: pointer !important;
+  z-index: 1000;
+  position: relative;
+}
+
+
+#objetivo{
+  height: 100px;
+  width: 515px;
+}
+
+
+#conheceu{
+  height: 50px;
+  width: 520px;
+  border-radius: 4px;
+}
+
+textarea{
+  font-size: 16px;
+  padding: 2px;
+}
+
+
+
+
+.backForm{
+
+  position: absolute;
+  z-index: -1;
+  width: 1500px;
+  top: 3650px;
+  left: 0px;
+  right: 0px;
+
+  
+}
+
+footer{
+ background: linear-gradient(90deg, #9E8262 0%, #B59E81 100%);
+  height: 250px;
+  display: flex;
+  position: relative;
+  margin-top: 20px;
+}
+
+.xadrez{
+  position: absolute;
+  bottom: -1;
+  left: -1;
+  right: 0;
+  height: 250px;
+}
+
+
+
+.NaveFooter{
+  font-family: 'Playfair Display', serif;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 400;
+
+}
+
+.FooterNavegacao{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: -100px;  
+}
+
+
+.NavFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  font-size: 24px;
+}
+
+.tituloNav{
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 14px;
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+.contatoFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-size: 24px;
+}
+
+
+.logoFooter{
+  height: 50px;
+  cursor: pointer;
+}
+
+
+.logosFooter{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom: 10px;
+  left: 110px;
+  height: 60px;
+}
+
+.topic{
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  line-height: 34px;
+  font-size: 20px;
+}
+
+
+.subtituloBanner {
+  position: absolute;
+  left: 100px;
+  top: 170px; /* Um pouco abaixo do título */
+  font-family: "Playfair Display", serif;
+  font-size: 18px; /* Tamanho menor para o cargo */
+  color: #FFFFFF;
+  max-width: 450px; /* Limita a largura para o texto não atravessar a imagem */
+  line-height: 1.4;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.dots-container {
+  position: absolute;
+  bottom: 20px; /* Fica no rodapé do banner */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 2000;
+}
+
+.dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+   /* A bolinha ativa fica preenchida */
+  transform: scale(1.2);
+  
+}
+
+/* Esconde o hambúrguer no Desktop */
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: white; /* Cor das barras */
+}
+
+
+/* =========================================
+   RESPONSIVIDADE - MOBILE (MAX 768px)
+   ========================================= */
+@media (max-width: 768px) {
+
+  /* --- Reset Geral de Estrutura --- */
+  body {
+    width: 100%;
+    overflow-x: hidden; /* Evita rolagem lateral indesejada */
+    
+  }
+
+  /* --- Header & Nav --- */
+  nav {
+    flex-direction: row;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 0;
+  }
+
+
+  .logoPrincipal{
+    height: 60px;
+  }
+  
+  .hamburger {
+        display: block; /* Mostra o botão no mobile */
+        z-index: 1001; /* Fica acima do menu aberto */
+    }
+
+    /* Transformação do botão em "X" quando ativo */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* O Menu Lateral */
+    .nav-menu {
+        position: fixed;
+        left: -100%; /* Começa escondido à esquerda */
+        top: 0; /* Cola no topo, cobrindo tudo */
+        flex-direction: column;
+        background-color: #421F38; /* Fundo Roxo da marca */
+        width: 100%;
+        height: 100vh; /* Altura total da tela */
+        text-align: center;
+        transition: 0.3s;
+        padding-top: 120px; /* Espaço para não ficar em cima do logo */
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        z-index: 1000; /* Garante que fique acima do conteúdo */
+    }
+
+    .nav-menu.active {
+        left: 0; /* Traz o menu para a tela */
+    }
+
+    .nav-menu li {
+        margin: 25px 0;
+    }
+
+    /* Aumenta a fonte dos links no mobile para facilitar o toque */
+    .nav-menu a {
+        font-size: 24px;
+        font-weight: 500;
+        font-family: 'Playfair Display', serif;
+    }
+
+
+  nav img {
+    max-width: 150px; /* Reduz logo */
+  }
+
+  /* --- Vídeo e Main Section --- */
+.videoinicio {
+    height: auto; /* Remove altura fixa de 1000px */   
+    background-image: none;
+  }
+
+video {
+    width: 100%; /* Ocupa a largura da tela */
+    height: auto; /* Mantém proporção */
+    padding: 0; /* Remove padding lateral */
+    margin-top: 20px;
+    aspect-ratio: auto;
+    margin-left: auto;
+    margin-bottom: 20px;
+  }
+
+  /* --- Títulos e Tipografia --- */
+  .cultureTitle {
+    position: relative; /* Remove absolute para fluir com o texto */
+    margin: 30px 20px;
+    font-size: 42px; /* Reduz tamanho da fonte */
+    line-height: 1.2;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  /* --- Pilares (Grid) --- */
+  .pilares {
+    margin: 40px 20px; /* Margem lateral segura */
+    gap: 30px;
+  }
+
+  .pilar {
+    margin-right: 0; /* Remove margem direita fixa */
+    font-size: 18px; /* Fonte menor */
+  }
+
+  .fotoPilar {
+    display: none; /* Imagens decorativas absolutas geralmente atrapalham no mobile. Recomendo ocultar ou reposicionar relative */
+  }
+
+  /* --- Slider / Banner --- */
+  .banner {
+    width: 100vh; /* Remove largura fixa de 1110px */
+    height: 200px; /* Altura ajustada */
+    margin-top: 40px;
+    margin-right: 0;
+  }
+
+  .bannerImg{
+    height: auto;
+    width: 650px;
+    object-fit: contain;
+    border: none;
+    margin-left: 0;
+  }
+
+
+
+  .tituloBanner {
+    font-size: 32px;
+    left: 20px; /* Ajusta posição */
+    line-height: 40px;
+  }
+
+  .subtituloBanner {
+    left: 20px;
+    font-size: 16px;
+    top: 60%;
+    width: 90%;
+  }
+
+  .dots-container {
+    bottom: 10px;
+  }
+
+  /* --- Seção 5 Anos --- */
+  .anos {
+    padding: 0 20px;
+  }
+
+  .anos p {
+    width: 100%; /* Texto fluido */
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .paragrafos{
+    flex-direction: column;
+    width: 90%;
+  }
+
+
+  .anos h1 {
+    font-size: 28px;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  /* --- Botões Home --- */
+  .botoesHome {
+    flex-direction: column; /* Empilha os botões */
+    gap: 20px;
+    margin-top: 30px;
+    width: 100% !important;
+  }
+
+  .botaoIndividual, .botaoDupla {
+    width: 100%; /* Largura total */
+    box-sizing: border-box;
+    padding: 20px;
+    justify-content: center;
+    height: auto;
+  }
+  
+  .botaoIndividual h1, .botaoDupla h1 {
+    font-size: 18px;
+  }
+
+  /* --- Depoimentos --- */
+  
+  /* Garanta que isso esteja dentro do seu @media query para mobile */
+
+.depoimentos {
+  padding: 0; /* Removi o padding lateral para o slide encostar na borda se quiser */
+  box-sizing: border-box;
+  margin-top: 50px;
+  /* align-items: center; -> Não necessário na div pai, mas não atrapalha */
+  overflow: hidden; /* Evita scroll horizontal indesejado na página inteira */
+}
+
+.cardsDepoimentos {
+  display: flex; /* Essencial para ficarem um ao lado do outro */
+  flex-direction: row;
+  
+  /* Lógica do Slide */
+  overflow-x: auto; /* Habilita o scroll horizontal */
+  scroll-snap-type: x mandatory; /* Faz "imã" no elemento ao soltar o dedo */
+  -webkit-overflow-scrolling: touch; /* Scroll suave no iOS */
+  
+  gap: 20px; /* Espaço entre os slides */
+  padding: 0 20px; /* Padding interno para o primeiro e último item não colarem na borda */
+  padding-bottom: 20px; /* Espaço extra para não cortar sombra se tiver */
+  
+  /* Esconder a barra de rolagem (opcional, fica mais clean) */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Esconder barra de rolagem no Chrome/Safari/Opera */
+.cardsDepoimentos::-webkit-scrollbar {
+  display: none;
+}
+
+.cardsDepoimentos img {
+  /* Tamanho do Slide */
+  width: 70%; /* DICA: Usar menos de 100% mostra uma pontinha do próximo slide, indicando que tem mais */
+  flex-shrink: 0; /* IMPORTANTE: Impede que a imagem encolha para caber na tela */
+  
+  height: auto;
+  scroll-snap-align: center; /* Centraliza a imagem na tela ao parar o scroll */
+  
+  /* Opcional: Design */
+  border-radius: 12px; 
+  object-fit: cover;
+  transition: transform 0.3s; /* Caso queira animar no futuro */
+}
+
+.botaoVisionary {
+    /* 1. Remove a margem fixa da esquerda e centraliza */
+    margin: 40px auto auto auto; 
+    text-align: center;
+    /* 2. Ajusta a largura para caber na tela */
+    width: 100%;       /* Ocupa 80% da tela */
+    max-width: 500px; /* Trava num tamanho máximo */
+    
+    /* 3. Reduz o padding lateral exagerado (era 80px) */
+    padding: 15px 20px; 
+    
+    /* 4. Ajusta o tamanho da fonte para não quebrar */
+    font-size: 20px; 
+    
+    /* Garante o display correto para alinhar itens */
+    display: flex; 
+  }
+
+.tituloDepoimento {
+  font-size: 28px;
+  text-align: center;
+  margin: 40px 20px;
+}
+
+  /* --- Formulário --- */
+  .form {
+    margin-top: 50px;
+  }
+
+  form {
+    margin: 0 20px; /* Margem segura */
+  }
+
+  .form h1 {
+    margin-left: 20px;
+    font-size: 36px;
+  }
+
+  .form h1::after {
+    width: 97%; /* Linha decorativa ajustada */
+  }
+
+  input, textarea {
+    width: 100%; /* Inputs fluidos */
+    box-sizing: border-box; /* Garante que padding não estoure a largura */
+    height: auto;
+  }
+
+  select{
+    box-sizing: border-box;
+  }
+
+ #conheceu {
+    width: 100% !important;
+    box-sizing: border-box;
+    height: 40px !important;
+  }
+  /* Elementos decorativos absolutos que quebram o layout mobile */
+  .aguiaHome, .backForm, .xadrez, .sino {
+    display: none; /* Ocultar no mobile para limpar o visual */
+  }
+
+  /* --- Footer --- */
+  footer {
+    height: auto;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .FooterNavegacao {
+    flex-direction: row;
+    margin-top: 0;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .NavFooter, .contatoFooter {
+    margin: 20px -10px;
+    align-items: center;
+  }
+
+  .topic{
+    font-size: 16px;
+    width: 100%;
+  }
+
+
+  .logosFooter {
+    position: relative; /* Remove absolute */
+    left: auto;
+    bottom: auto;
+    justify-content: center;
+    margin-top: 20px;
+    height: 50px;
+  }
+
+    #enviar {
+    margin: 30px auto; /* Centraliza botão */
+    width: 200px;
+  }
+
+
+}
+
+
+@media (max-width: 480px) {
+
+  /* 1. O BANNER - O vilão principal */
+  .banner {
+    width: 100% !important; /* Força a largura da tela */
+    height: 380px; /* Aumentei a altura para caber o texto empilhado */
+    margin: 20px 0; /* Remove margens laterais estranhas */
+    border: none; /* Remove borda se estiver atrapalhando */
+  }
+
+  .bannerImg {
+    width: 100% !important;
+    height: 100% !important;
+    
+    object-fit: cover !important; 
+    
+    /* Opcional: Garante que o centro da imagem seja o foco */
+    object-position:100vh important! ;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  /* Texto do Banner - Reduzindo para caber no iPhone */
+  .tituloBanner {
+    font-size: 32px !important; /* Fonte menor */
+    left: 20px !important;
+    width: 90%; /* Garante que não vaze pra direita */
+    top: 40%; /* Sobe um pouco */
+    line-height: 1.1;
+  }
+
+  .subtituloBanner {
+    font-size: 16px !important;
+    left: 20px !important;
+    top: 65%; /* Fica abaixo do título */
+    width: 85%;
+  }
+
+  /* As bolinhas de navegação */
+  .dots-container {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  
+
+
+}

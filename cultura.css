@@ -1,0 +1,1248 @@
+.whatsapp-link {
+    position: fixed; /* O segredo para ele "correr" junto com a tela */
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366; /* Verde Oficial do WhatsApp */
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000; /* Garante que fique acima de tudo */
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Efeito Hover (passar o mouse) */
+.whatsapp-link:hover {
+    transform: scale(1.1);
+    background-color: #128c7e; /* Verde mais escuro ao passar o mouse */
+}
+
+/* Ícone SVG */
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+    fill: #fff;
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #421F38;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+
+  header{
+      background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+
+  }
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 110px;
+    margin-left: 120px;
+    font-family: 'Inter', sans-serif;
+}
+
+ul, li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin-right: 20px;
+
+}
+
+
+
+
+textarea{
+  font-size: 16px;
+  padding: 2px;
+}
+nav ul a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+  }
+
+ a{
+    text-decoration: none;
+  }
+
+  footer a{
+    color: white;
+  }
+
+
+.logoPrincipal{
+  height: 80px;
+  cursor: pointer;
+}
+
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.imgFundo{
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+    right: 0;
+}
+
+.titulos{
+    display: flex;
+    flex-direction: column;
+    
+    grid-column: 2 / span 6;
+    color: white;
+    margin-top: 100px;
+    animation: inicio 2s ease-out forwards;
+    }
+
+.titulos h1{
+color: #FFF;
+text-shadow: 15px 4px 15.6px rgba(0, 0, 0, 0.25);
+font-family: "Playfair Display";
+font-size: 46px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.titulos h1 span{
+   color: #957755;
+font-family: "Playfair Display";
+font-size: 46px;
+font-style: italic;
+font-weight: 500;
+line-height: normal;
+}
+
+.titulos h2{
+    margin-top: -30px;
+    font-size: 42px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+    font-style: italic;
+    text-shadow: 15px 4px 15.6px rgba(0, 0, 0, 0.25);
+}
+
+.fotosPartners{
+    grid-column: 8 / span 10;
+    margin-top: 50px;
+}
+
+.muitoAlem{
+    margin-top: -20px;
+    width: 450px;
+    position: relative;
+}
+
+.textoAlem{
+    position: absolute;
+    top: 320px;
+    left: 150px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+    font-style: italic;
+}
+.descricaoAlem{
+    width: 460px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+}
+
+.feNaVisao{
+    grid-column: 2 / span 6;
+    margin-top: 50px;
+    width: 450px;
+    margin-left: -10px;
+    position: relative;
+}
+
+.textoVisao{
+    position: absolute;
+    top: 55px;
+    left: 100px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.Visao{
+    font-style: italic;
+}
+
+.blocoVisao{
+    grid-column: 2 / span 6;
+    margin-top: 100px;
+    width: 450px;
+    margin-left: -10px;
+    position: relative;
+}
+
+.blocoVisao p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -10px;
+}
+
+.textoHonra{
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+
+}
+
+.blocoHonra h1{
+    text-align: center;
+    line-height: 1.05;
+}
+
+.blocoHonra{
+    grid-column: 2 / span 6;
+    width: 450px;
+    margin-left: -10px;
+    position: relative;
+   
+}
+
+.blocoHonra p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -10px;
+}
+
+.blocoPasso{
+    grid-column: 2 / span 6;
+    width: 450px;
+    margin-left: -10px;
+    position: relative;
+    margin-bottom: -40px;
+}
+
+.textoPasso{
+    position: absolute;
+    top: 55px;
+    left: 70px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.blocoPasso p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -10px;
+}
+
+
+.blocoVerdade{
+    grid-column: 2 / span 6;
+    width: 450px;
+    margin-left: -10px;
+    position: relative;
+    
+}
+
+.textoVerdade{
+    position: absolute;
+    top: 55px;
+    left: 70px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.blocoVerdade p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -10px;
+}
+
+.blocoAmor{
+    grid-column: 8 / span 5;
+    grid-row: 1;
+    position: relative;
+    margin-bottom: 100px;
+    margin-top: 100px;
+    
+
+}
+
+.esquerda{
+    transform: scaleX(-1);
+    margin-left: -30px;
+}
+
+.textoAmor{
+    position: absolute;
+    top: 55px;
+    left: 150px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.blocoAmor p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -30px;
+    width: 450px;
+    text-overflow: initial;
+}
+ 
+
+.blocoExcelencia{
+    grid-column: 8 / span 5;
+    grid-row: 2;
+    position: relative;
+    margin-bottom: 100px;
+   
+}
+
+.textoExcelencia{
+    position: absolute;
+    top: 35px;
+    left: 120px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+    text-align: center;
+}
+
+.blocoExcelencia p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -30px;
+    width: 450px;
+    text-overflow: initial;
+}
+
+.blocoExiste{
+    grid-column: 8 / span 5;
+    grid-row: 3;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.textoExiste{
+    position: absolute;
+    top: 55px;
+    left: 130px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.blocoExiste p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -30px;
+    width: 450px;
+    text-overflow: initial;
+}
+
+.blocoGuardioes{
+    grid-column: 8 / span 5;
+    grid-row: 4;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.textoGuardioes{
+    position: absolute;
+    top: 30px;
+    left: 130px;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.blocoGuardioes p{
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: white;
+    margin-left: -30px;
+    width: 450px;
+
+}
+
+.grego{
+    position: absolute;
+    right: 0;
+    top: 1000px;
+    z-index: -1;
+    width: 100%;
+}
+
+
+
+.blocoVisioanry{
+    margin-top: 120px;
+    display: inline-flex;
+    margin-bottom: 100px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 310px;
+    color: white;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    padding: 5px 20px 5px 20px;
+    background: linear-gradient(90deg, #957755 0%, #B59E81 100%);
+    box-shadow: -1px 13px 12.7px 9px rgba(0, 0, 0, 0.14);
+    color: #421F38;
+    position: relative;
+}
+
+
+.tornarVisionary{
+    font-weight: 500;
+    font-family: 'Playfair Display', serif;
+}
+
+.tornarVisionary span{
+    font-style: italic;
+    color: #0F1F2E;
+}
+
+.aguiaVision{
+    position: absolute;
+    width: 500px;
+    left: -200px;
+    top: 2650px;
+    z-index: -1;
+}
+
+.passos-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+.passos-section{
+    margin-top: -100px;
+}
+
+
+.passo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 30px;
+    color: white;
+    position: relative;
+}
+.passo-item::after {
+    content: "";
+    position: absolute;
+    right: 0; 
+    top: 180px; 
+    transform: translateY(-50%); 
+    height: 380px; 
+    width: 2px; 
+    background-color: rgba(149, 119, 85, 0.5); 
+}
+
+.passo-item::before {
+    display: none;
+}
+
+
+.passo-item:first-child::before {
+    display: block;
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 180px;
+    transform: translateY(-50%);
+    height: 400px;
+    width: 2px; 
+    background-color: rgba(149, 119, 85, 0.5);
+}
+
+.passo-numero {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    background: linear-gradient(180deg, #957755 0%, #C7B299 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+    text-shadow: 8px 4px 7.5px rgba(0, 0, 0, 0.25);
+
+}
+
+.passo-numero{
+    font-weight: 700;
+}
+
+.passo-item p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+.botaoVisionary{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px auto 100px auto;
+    padding: 20px 80px;
+    background: #0F1F2E;
+
+
+    box-shadow: -1px 13px 12.7px 9px rgba(0, 0, 0, 0.14);
+    color: white;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    margin-top: 100px;
+    margin-left: 480px;
+}
+
+
+
+.instagram h1{
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    font-weight: 400;
+    text-align: center;
+    font-style: italic;
+
+}
+
+
+
+
+
+
+
+.form{
+  margin-top: 100px;
+  overflow: hidden;
+}
+
+form{
+  overflow: hidden;
+  margin-left: 110px;
+}
+
+.form h1{
+  color: rgba(249, 247, 244, 0.98);
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 100;
+  margin-left: 110px;
+  margin-bottom: 0px;
+}
+
+.form h1::after{
+  content: '';
+  display: block;
+  width: 400px;
+  height: 2px;
+  background-color: white;
+  margin-top: 5px;
+}
+
+
+
+.ready{
+  font-style: italic;
+  font-weight: 500;
+}
+
+label{
+  display: block;
+  margin-top: 16px;
+  color: rgba(249, 247, 244, 0.98);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+input{
+  display: block;
+  margin-top: 10px;
+  width: 500px;
+  height: 20px;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+#enviar{
+  margin-top: 30px;
+  width: 240px;
+  height: 40px;
+  background: linear-gradient(90deg, #92816C 0%, #C7B299 27.88%);
+  color: #421F38;
+  font-family: Inter;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 235px;
+  border-radius: 4px;
+  cursor: pointer !important;
+  z-index: 1000;
+  position: relative;
+}
+
+
+#objetivo{
+   height: 100px;
+  width: 515px;
+}
+
+
+#conheceu{
+  height: 50px;
+  width: 520px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+
+
+
+
+.backForm{
+
+  position: absolute;
+  z-index: -1;
+  width: 1500px;
+  top: 3610px;
+  left: 0px;
+  right: 0px;
+
+  
+}
+
+footer{
+ background: linear-gradient(90deg, #9E8262 0%, #B59E81 100%);
+  height: 250px;
+  display: flex;
+  position: relative;
+  margin-top: 20px;
+}
+
+.xadrez{
+  position: absolute;
+  bottom: -1;
+  left: -1;
+  right: 0;
+  height: 250px;
+}
+
+
+
+.NaveFooter{
+  font-family: 'Playfair Display', serif;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 400;
+
+}
+
+.FooterNavegacao{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: -100px;  
+}
+
+
+.NavFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  font-size: 24px;
+}
+
+.tituloNav{
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 14px;
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+.contatoFooter{
+  display: flex;
+  flex-direction: column;
+  margin-left: 120px;
+  margin-top: 50px;
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-size: 24px;
+}
+
+
+.logoFooter{
+  height: 50px;
+  cursor: pointer;
+}
+
+
+.logosFooter{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom: 10px;
+  left: 110px;
+  height: 60px;
+}
+
+.topic{
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  line-height: 34px;
+  font-size: 20px;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: white; /* Cor das barras */
+}
+
+
+
+
+/* =========================================
+   ADAPTAÇÃO MOBILE (Max-width: 768px)
+   ========================================= */
+@media (max-width: 768px) {
+
+  /* --- Ajustes Gerais e Layout --- */
+  body {
+    overflow-x: hidden; /* Evita rolagem lateral indesejada */
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column; /* Transforma o Grid em Pilha */
+    padding: 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* --- Header e Navegação --- */
+  nav {
+    flex-direction: row;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 0;
+  }
+
+
+  .logoPrincipal{
+    height: 60px;
+  }
+  
+  .hamburger {
+        display: block; /* Mostra o botão no mobile */
+        z-index: 1001; /* Fica acima do menu aberto */
+    }
+
+    /* Transformação do botão em "X" quando ativo */
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* O Menu Lateral */
+    .nav-menu {
+        position: fixed;
+        left: -100%; /* Começa escondido à esquerda */
+        top: 0; /* Cola no topo, cobrindo tudo */
+        flex-direction: column;
+        background-color: #421F38; /* Fundo Roxo da marca */
+        width: 100%;
+        height: 100vh; /* Altura total da tela */
+        text-align: center;
+        transition: 0.3s;
+        padding-top: 120px; /* Espaço para não ficar em cima do logo */
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        z-index: 1000; /* Garante que fique acima do conteúdo */
+    }
+
+    .nav-menu.active {
+        left: 0; /* Traz o menu para a tela */
+    }
+
+    .nav-menu li {
+        margin: 25px 0;
+    }
+
+    /* Aumenta a fonte dos links no mobile para facilitar o toque */
+    .nav-menu a {
+        font-size: 24px;
+        font-weight: 500;
+        font-family: 'Playfair Display', serif;
+    }
+
+
+  nav img {
+    max-width: 150px; /* Reduz logo */
+  }
+
+  /* --- Títulos e Banner Principal --- */
+  .titulos {
+    margin-top: 40px;
+    text-align: center;
+    grid-column: auto;
+  }
+
+  .titulos h1, .titulos h1 span {
+    font-size: 56px; /* Reduz fonte */
+  }
+
+  .titulos h2 {
+    font-size: 52px;
+    margin-top: -10px;
+  }
+
+  /* Imagens de fundo decorativas */
+    .grego {
+    opacity: 0.3; /* Suaviza fundos para leitura */
+    width: 100%;
+    top: auto;
+    position: fixed; /* Ou absolute, dependendo do efeito desejado */
+  }
+
+  .imgFundo{
+    top: 100px;
+  }
+  
+  .aguiaVision {
+     left: -100px;
+     width: 300px;
+     top: 0;
+  }
+
+  /* --- Blocos de Conteúdo (Cards com Texto e Fundo) --- */
+  /* Resetando larguras fixas para fluídas */
+  .muitoAlem, 
+  .blocoVisao, 
+  .blocoHonra, 
+  .blocoPasso, 
+  .blocoVerdade, 
+  .blocoAmor, 
+  .blocoExcelencia, 
+  .blocoExiste, 
+  .blocoGuardioes {
+    width: 100%;
+    max-width: 100%;
+    margin: 10px 0;
+    grid-column: auto; /* Remove grid positioning */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Ajuste das imagens que servem de moldura */
+  .feNaVisao{
+    width: 100%;
+    height: auto;
+  }
+
+  .muitoAlem{
+    width: 100%;
+    height: 120px;
+  }
+
+
+
+  /* --- Centralização dos Textos sobre as Imagens --- */
+  /* O truque aqui é centralizar absolutamente relativo ao pai */ 
+ 
+  .textoHonra, 
+  .textoPasso, 
+  .textoVerdade, 
+  .textoAmor {
+    position: static; /* Remove absolute no mobile para fluir */
+    margin-top: -100px; /* Puxa um pouco pra cima se necessário */
+    margin-bottom: 80px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+    left: auto;
+    top: auto;
+    color: #B59E81; /* Destaque se o fundo for escuro, ou mantenha white */
+    z-index: 1;
+  }
+
+  .textoGuardioes{
+    position: static;
+    margin-top: -110px;
+    margin-bottom: 60px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+    left: auto;
+    top: auto;
+    color: #B59E81;
+    z-index: 1;
+  }
+
+  .textoExiste{
+    position: static;
+    margin-top: -90px;
+    margin-bottom: 60px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+    left: auto;
+    top: auto;
+    color: #B59E81;
+    z-index: 1;
+  }
+  
+  .textoExcelencia{
+    position: static;
+    margin-top: -110px;
+    margin-bottom: 60px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+    left: auto;
+    top: auto;
+    color: #B59E81;
+    z-index: 1;
+  }
+
+  .textoAlem{
+    position: static;
+    margin-top: -90px;
+    margin-bottom: 60px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+    left: auto;
+    top: auto;
+    color: #B59E81;
+    z-index: 1;
+  }
+
+  .textoVisao{
+    position: static;
+    margin-top: -90px;
+    margin-bottom: 60px;
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+   margin-left: -10px;
+    top: auto;
+    color: #B59E81;
+    z-index: 1;
+  }
+
+  /* Ajuste dos parágrafos descritivos */
+  .descricaoAlem, 
+  .blocoVisao p, 
+  .blocoPasso p, 
+  .blocoVerdade p, 
+  .blocoAmor p, 
+  .blocoExcelencia p, 
+  .blocoExiste p
+   {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+    text-align: justify; /* Melhora leitura em blocos */
+    margin-left: 0; /* Remove margens negativas */
+  }
+
+  .blocoHonra p, .blocoGuardioes p  {
+    text-align: justify; /* Centraliza especificamente este bloco */
+    margin-top: -10px;
+    width: 100%;
+    margin: 0;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  /* Ajuste específico para espelhar imagens */
+  .esquerda {
+    margin-left: 0;
+    transform: none; /* Remove espelhamento se atrapalhar layout, ou ajuste */
+  }
+
+  /* --- Seção Visionary (Call to Action) --- */
+  .blocoVisioanry {
+    margin: 60px 0;
+    margin-left: 0; /* Remove margem esquerda gigante */
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 20px;
+  }
+
+  /* --- Passos (I, II, III) --- */
+  .passos-section {
+    margin-top: 0;
+  }
+
+  .passos-container {
+    grid-template-columns: 1fr; /* 1 Coluna */
+    gap: 40px;
+    padding: 0;
+  }
+
+  /* Remove as linhas verticais do desktop */
+  .passo-item::after, 
+  .passo-item:first-child::before {
+    display: none;
+  }
+  
+  /* Adiciona borda inferior para separar visualmente */
+  .passo-item {
+    border-bottom: 1px solid rgba(149, 119, 85, 0.3);
+    padding-bottom: 20px;
+  }
+  
+  .passo-item:last-child {
+    border-bottom: none;
+  }
+
+  /* --- Botão Final --- */
+  .botaoVisionary {
+    margin: 30px ;
+    margin-left: 160px; /* Remove margin-left fixa */
+    width: 50%;
+    box-sizing: border-box;
+    font-size: 20px;
+    padding: 15px;
+  }
+  
+  .fotosPartners {
+      display: none; /* Geralmente fotos de fundo complexas atrapalham no mobile, ou ajuste width para 100% */
+  }
+
+    /* --- Formulário --- */
+  .form {
+    margin-top: 50px;
+  }
+
+  form {
+    margin: 0 20px; /* Margem segura */
+  }
+
+  .form h1 {
+    margin-left: 20px;
+    font-size: 36px;
+  }
+
+  .form h1::after {
+    width: 97%; /* Linha decorativa ajustada */
+  }
+
+  input, textarea {
+    width: 100%; /* Inputs fluidos */
+    box-sizing: border-box; /* Garante que padding não estoure a largura */
+    height: auto;
+  }
+
+   #conheceu {
+    width: 100% !important;
+    box-sizing: border-box;
+    height: 40px !important;
+  }
+
+  #enviar {
+    margin: 30px auto; /* Centraliza botão */
+    width: 200px;
+  }
+
+  /* Elementos decorativos absolutos que quebram o layout mobile */
+  .aguiaVision, .backForm, .xadrez {
+    display: none; /* Ocultar no mobile para limpar o visual */
+  }
+
+
+
+
+  /* --- Footer --- */
+  footer {
+    height: auto;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .FooterNavegacao {
+    flex-direction: row;
+    margin-top: 0;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .NavFooter, .contatoFooter {
+    margin: 20px -10px;
+    align-items: center;
+  }
+
+  .topic{
+    font-size: 16px;
+    width: 100%;
+  }
+
+
+  .logosFooter {
+    position: relative; /* Remove absolute */
+    left: auto;
+    bottom: auto;
+    justify-content: center;
+    margin-top: 20px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px){
+
+  .textoVisao{
+    margin-top: -70px;
+  }
+
+  .textoHonra{
+    margin-top: -82px;
+  }
+
+  .textoPasso{
+    margin-top: -70px;
+  }
+
+  .textoVerdade{
+    margin-top: -70px;
+  }
+
+  .textoAmor{
+    margin-top: -70px;
+  }
+
+  .textoExcelencia{
+    margin-top: -90px;
+    font-size: 30px;
+  }
+
+  .textoExiste{
+    margin-top: -70px;
+  }
+
+  .textoGuardioes{
+    margin-top: -90px;
+    font-size: 30px;
+  }
+
+  .botaoVisionary{
+    margin-left: 110px;
+  }
+
+}
